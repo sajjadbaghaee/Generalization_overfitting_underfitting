@@ -129,13 +129,11 @@ By the end of the notebook, you should clearly see:
 
 ---
 
-## 📬 Contact
-
-If you find issues, have suggestions, or want to collaborate:
-
-**Sajjad Baghaee (Alper Alioglu)**  
-GitHub: https://github.com/sajjadbaghaee
-
----
-
 ⭐ If you find this repository helpful, consider giving it a star!
+
+<p align="center">
+  <strong> 🔥📘💻 More Codes and Tutorials are available at:</strong><br>
+  <a href="https://github.com/sajjadbaghaee">
+    <img src="https://img.shields.io/badge/GitHub-sajjadbaghaee-blue?logo=github">
+  </a>
+</p>
